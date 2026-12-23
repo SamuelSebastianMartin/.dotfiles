@@ -160,11 +160,15 @@ au BufNewFile,BufRead *.mom set filetype=groff
 au BufNewFile,BufRead *.ms set filetype=groff
 
 "-------------- RECOGNISE .tex AS LaTeX ------------------"
-
-
 augroup tex_filetype
     autocmd!
     autocmd BufNewFile,BufRead *.tex set filetype=tex
+augroup END
+
+"-------------- RECOGNISE .pro AS text ------------------"
+augroup chordpro_files
+  autocmd!
+  autocmd BufRead,BufNewFile *.pro setlocal filetype=text spell
 augroup END
 
 
